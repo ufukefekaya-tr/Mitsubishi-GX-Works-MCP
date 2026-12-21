@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="202" viewBox="0 0 1040 202" role="img">
+<title>n95 düğümünde X0 adresinden X3 adresine geçiş</title>
+<defs><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#324457"/></pattern></defs>
+<rect width="1040" height="202" rx="14" fill="#0c1826"/>
+<rect x="504" y="12" width="520" height="178" fill="url(#grid)"/>
+<rect x="33" y="39" width="7" height="17" rx="2" fill="#ff937c"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="53" y="54" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#ff937c" font-weight="700">MITSUBISHI FX3U</text>
+<text x="32" y="109" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="31" fill="#f8fbff" font-weight="700">Giriş adresi değişimi</text>
+<text x="34" y="156" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#a8bbce" font-weight="500">GX Works2   /   .gxw</text>
+<rect x="574" y="43" width="146" height="116" rx="6" fill="#102234" stroke="#a3b6cd" stroke-width="2"/>
+<text x="647" y="80" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="20" fill="#c2d0e6" font-weight="500">n95</text>
+<text x="647" y="131" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="37" fill="#a3b6cd" font-weight="700">X0</text>
+<rect x="816" y="43" width="146" height="116" rx="6" fill="#102234" stroke="#ff937c" stroke-width="2"/>
+<text x="889" y="80" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="20" fill="#c2d0e6" font-weight="500">n95</text>
+<text x="889" y="131" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="37" fill="#ff937c" font-weight="700">X3</text>
+<path d="M739 101H797 M784 88L797 101L784 114" fill="none" stroke="#ff937c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
