@@ -19,8 +19,8 @@ $server = [ordered]@{ command = ''; args = @() }
 
 # Sabit sürümü yalnızca istenirse indir. İmza yerine SHA-256 bütünlük denetimi yapılır.
 $url = 'https://github.com/Arienax/gxworks-agent/releases/download/v0.6.1/GXWorks-Agent-MCP-windows-x64.zip'
-$sha256 = 'd56d8aa13ac5d9e392adbb8e1abe566e3b3ac4659ad47b6b82fcbb00914a6023'
-$root = Join-Path $PSScriptRoot 'paket-v0.6.1'
+$sha256 = 'f7008fdf88a0ed89a3ba82f7994ec159f8274059b972372650d147ac5cd1fa6f'
+$root = Join-Path $PSScriptRoot 'paket-v0.6.1-r2'
 $server.command = Join-Path $root 'GXWorks-Agent-MCP/gxworks-agent-mcp.exe'
 $server.args = @('--mode','local')
 if ($Indir -or $Zip) {

@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "mitsubishi-gxworks": {
+      "command": "C:\\MCP\\Mitsubishi\\turkce\\paket-v0.6.1-r2\\GXWorks-Agent-MCP\\gxworks-agent-mcp.exe",
+      "args": [
+        "--mode",
+        "local"
+      ]
+    },
+    "mitsubishi-got": {
+      "command": "C:\\MCP\\Mitsubishi\\turkce\\gt3-mcp\\.venv\\Scripts\\gt3-mcp.exe",
+      "args": []
+    }
+  }
+}

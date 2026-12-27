@@ -1,0 +1,7 @@
+.venv/
+.venv32/
+__pycache__/
+*.egg-info/
+*.bak
+*.tmp.GTX
+*.tmp.GTY
